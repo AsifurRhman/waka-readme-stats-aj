@@ -18,6 +18,8 @@ from yearly_commit_calculator import calculate_commit_data
 from graphics_list_formatter import make_list, make_commit_day_time_list, make_language_per_repo_list
 
 
+import utils.transport
+import utils.session
 async def get_waka_time_stats(repositories: Dict, commit_dates: Dict) -> str:
     """
     Collects user info from wakatime.
